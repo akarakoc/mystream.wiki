@@ -4,7 +4,7 @@ Web annotation model is a way that provides a standard description model to enab
 
 ### General Properties:
 
-Annotations are enabled by relations of systems as rooted and directed graphs. The main parts of the resource are bodies and targets. There must be at least one or more targets, on the contrary there may be no body. The body includes the resources which are related to the target. Bodies and targets may have their own properties. They may be specific segment of the resource, styled, at a specific state or combination of them to play a specific role.
+Annotations are enabled by relations of systems as rooted and directed graphs. The main parts of the resource are bodies and targets. There must be at least one or more targets, on the contrary there may not be a body. The body includes the resources which are related to the target. Bodies and targets may have their own properties. They may be specific segment of the resource, styled, at a specific state or combination of them to play a specific role.
 
 ### Model 
 
