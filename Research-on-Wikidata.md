@@ -20,4 +20,4 @@ It should be mentioned that Wikidata does not contain automatic two-directional 
 
 **Resources**
 
-* [Wikidata : Introduction](https://www.wikidata.org/)
+* [Wikidata : Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction)
