@@ -1,14 +1,12 @@
-web annotation model
+### Definition:
 
-Definition:
+Web annotation model is a way that provides a standard description model to enable annotations to be shared between systems. To do this, the model uses a structured pre-defined serialized model that includes key objects.
 
-Web annontation model is a way that provides a standard description model to enable annontations to be shared between systems. To do this, the model uses a structured pre-defined serialized model that includes key objects.
+### General Properties:
 
-General Properties:
+Annotations are enabled by relations of systems as rooted and directed graphs. The main parts of the resource are bodies and targets. There must be at least one or more targets, on the contrary there may be no body. The body includes the resources which are related to the target. Bodies and targets may have their own properties. They may be specific segment of the resource, styled, at a specific state or combination of them to play a specific role.
 
-Annotatios are enabled by relations of systems as rooted and directed graphs. The main parts of the resource are bodies and targets. There must be at least one or more targets, on the contraty there may be no body. The body includes the resources which are related to the target. Bodies and targets may have their own properties. They may be spesific segment of the resource, styled, at a spesific state or combination of them to play a spesific role.
-
-Model 
+### Model 
 
 | Term | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -18,4 +16,30 @@ Model
 | Annotation | Class |	The class for Web Annotations. The Annotation class must be associated with an Annotation using type. |
 | body | Relationship |	The relationship between an Annotation and its Body. There should be 1 or more body relationships associated with an Annotation but there may be 0. |
 | target | Relationship |The relationship between an Annotation and its Target. There must be 1 or more target relationships associated with an Annotation. |
-| ------------- | ------------- | ------------- |
+
+
+### Example:
+
+<pre><code>
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno2",
+  "type": "Annotation",
+  "body": {
+    "id": "http://example.org/analysis1.mp3",
+    "format": "audio/mpeg",
+    "language": "fr"
+  },
+  "target": {
+    "id": "http://example.gov/patent1.pdf",
+    "format": "application/pdf",
+    "language": ["en", "ar"],
+    "textDirection": "ltr",
+    "processingLanguage": "en"
+  }
+}
+</code></pre>
+
+### References and Links
+[W3C Web Annotation Model Publication](https://www.w3.org/TR/annotation-model/)
+[Sample Use Cases are published by W3C](https://w3c.github.io/dpub-annotation/)
