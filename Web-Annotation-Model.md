@@ -6,7 +6,7 @@ Web annotation model is a way that provides a standard description model to enab
 
 Annotations are enabled by relations of systems as rooted and directed graphs. The main parts of the resource are bodies and targets. There must be at least one or more targets, on the contrary there may not be a body. The body includes the resources which are related to the target. Bodies and targets may have their own properties. They may be specific segment of the resource, styled, at a specific state or combination of them to play a specific role.
 
-### Model 
+### Model:
 
 | Term | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -40,7 +40,7 @@ Annotations are enabled by relations of systems as rooted and directed graphs. T
 }
 </code></pre>
 
-### References and Links
+### References and Links:
 
 1. [W3C Web Annotation Model Publication](https://www.w3.org/TR/annotation-model/)<br/>
 2. [Sample Use Cases are published by W3C](https://w3c.github.io/dpub-annotation/)
