@@ -41,5 +41,6 @@ Annotations are enabled by relations of systems as rooted and directed graphs. T
 </code></pre>
 
 ### References and Links
-| 1 | [W3C Web Annotation Model Publication](https://www.w3.org/TR/annotation-model/) |
-| 2 | [Sample Use Cases are published by W3C](https://w3c.github.io/dpub-annotation/) |
+
+[W3C Web Annotation Model Publication](https://www.w3.org/TR/annotation-model/)<br/>
+[Sample Use Cases are published by W3C](https://w3c.github.io/dpub-annotation/)
