@@ -9,6 +9,7 @@ melikeateskarayol@gmail.com
 
 tutku.bayri@boun.edu.tr
 
+***
 ## CONTENT OF THE PAGE
 
 **Research Section:**
@@ -17,7 +18,9 @@ The project is based on the concepts of web consortium data models like Activity
 [Web Annotation Model](https://github.com/akarakoc/SWE574/wiki/Research-on-Web-Annotation-Model)<br>
 [Wikidata](https://github.com/akarakoc/SWE574/wiki/Research-on-Wikidata)
 
-** Meetings **
+***
+
+**Meetings**
 
 * The meetings will be performed on each Monday.
 * The topics will be discussed on the meeting will be:
@@ -28,5 +31,5 @@ The project is based on the concepts of web consortium data models like Activity
    - Evaluation of the project resource and its planning.
    - Task allocation.
 
-The associated meeting links are listed below:
+You can find the associated meeting notes here:
 
