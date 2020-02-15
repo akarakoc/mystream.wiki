@@ -8,16 +8,16 @@ Activity stream provides a specification for structure to store metadata of acti
 
 Activity Streams 2.0 has new evolved features differently from Activity streams 1.0 and these are : 
 
-1 - Multi-lingual representation of activities
-2 - Unification of "verb" and "objectType" to "type"
-3 - Removal of activity types and object types that weren't core to social use cases
-4 - Introduction of the Link type for richly-described links
-5 - Incorporation of audience targeting into the core spec
-6 - The generalized "Undo" activity type, so all activities can be undone
-7 - Consistent collection and paging representation
-8 - Formalizing the namespace of the base vocabulary of object types and activity types
-8 - Extensibility framework for other types and properties
-9 - Compatibility with JSON-LD
+1. Multi-lingual representation of activities
+1. Unification of "verb" and "objectType" to "type"
+1. Removal of activity types and object types that weren't core to social use cases
+1. Introduction of the Link type for richly-described links
+1. Incorporation of audience targeting into the core spec
+1. The generalized "Undo" activity type, so all activities can be undone
+1. Consistent collection and paging representation
+1. Formalizing the namespace of the base vocabulary of object types and activity types
+1. Extensibility framework for other types and properties
+1. Compatibility with JSON-LD
 
 ## Serialization 
 
