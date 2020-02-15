@@ -12,7 +12,7 @@ tutku.bayri@boun.edu.tr
 ***
 ## CONTENTS
 
-*** Researches:**
+**- Researches:**
    - [Web Annotation Model](https://github.com/akarakoc/SWE574/wiki/Research-on-Web-Annotation-Model)<br>
    - [Wikidata](https://github.com/akarakoc/SWE574/wiki/Research-on-Wikidata)
 
