@@ -8,6 +8,21 @@ Annotations are enabled by relations of systems as rooted and directed graphs. T
 
 ### Model:
 
+A model can consisting of multiple types. There are 9 different types in the context of the model.
+
+| **Type** | **Description** |
+| ------------- | ------------- |
+| **IRI** | IRI is an extended version of URI which allows to use unicode whereas URI's use context as a subset of ASCII characters. |
+| **Resource** | The item which is represented by an IRI. |
+| **Web Resource** | The specific resource which is represented by an IRI according to webarch. |
+| **External Web Source** | The specific resources that are not part of annotation itself but refer the address of an item |
+| **Property** | Property is a feature of a resource which is particulary a datatype. |
+| **Relationship** | A relationship implies the type of relation to distinguish the features. |
+| **Class** | Classes define the classes of the resources as IRI. |
+| **Type** | Types associate an Instance of a class to the Class it belongs to. |
+| **Instance** | An element of a group of Resources represented by a particular Class. |
+
+### Example Model:
 | Term | Type | Description |
 | ------------- | ------------- | ------------- |
 | @context | Property |	The context that determines the meaning of the JSON as an Annotation. The Annotation must have 1 or more @context values and http://www.w3.org/ns/anno.jsonld must be one of them. If there is only one value, then it must be provided as a string. |
