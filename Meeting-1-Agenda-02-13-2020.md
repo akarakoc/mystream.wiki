@@ -5,9 +5,9 @@
 ***
 
 **Participants:** 
-- [Ali Karakoç](ali.karakoc@boun.edu.tr)<br>
-- [Melike Ateş Karayol](melikeateskarayol@gmail.com)<br>
-- [Tutku Bayrı](tutku.bayri@boun.edu.tr)
+- [Ali Karakoç](https://github.com/akarakoc)<br>
+- [Melike Ateş Karayol](https://github.com/mateskarayol)<br>
+- [Tutku Bayrı](https://github.com/tutkubayri)
 
 ***
 **Agenda:**
