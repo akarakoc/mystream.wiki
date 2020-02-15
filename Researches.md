@@ -1,0 +1,1 @@
+The researches will be based on the web consortium modeling concepts and their usage. Under this section the overview of the concepts can be found.
