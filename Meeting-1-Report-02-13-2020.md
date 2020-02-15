@@ -17,7 +17,7 @@
   - **W3C Web Annotation Model Report :** Ali Karakoç
   - **W3C Activity Stream Model Report :** Melike Ateş Karayol
   - **Wİkidata Report:** Tutku Bayrı
-* The reports will be review by all the contributors.
+* The reports will be reviewed by all the contributors.
 * Github wiki will be organized and all information related the project will be documented on there.
 * Issues, labels, project and milestones will be organized.
 * The next meeting will be held at 17 February 2020 and the topics will be discussed are:
