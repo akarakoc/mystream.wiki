@@ -17,7 +17,7 @@ The topics of meeting which will be held on 13 February 2020 are:
 - Building a repository.
 - Creating a project and allocate tasks.
 - Discussion of research topics and their scope.
-- Allocating the task
+- Allocating of the tasks.
 - Discussion and Review.
 
 ***
