@@ -12,7 +12,7 @@ tutku.bayri@boun.edu.tr
 ## CONTENT OF THE PAGE
 
 **Research Section:**
-The project is based on the concepts of web consortium data models like Activity Stream and Web Annotation Models. The semantic linking of Wikidata is also used by our project. You can find the overview of these concepts and related resource from the navigation bar which referenced those follownig links:
+The project is based on the concepts of web consortium data models like Activity Stream and Web Annotation Models. The semantic linking of Wikidata is also used by our project. You can find the overview of these concepts and related resource from the navigation bar which referenced via these follownig links:
 
 [Web Annotation Model](https://github.com/akarakoc/SWE574/wiki/Research-on-Web-Annotation-Model)<br>
 [Wikidata](https://github.com/akarakoc/SWE574/wiki/Research-on-Wikidata)
