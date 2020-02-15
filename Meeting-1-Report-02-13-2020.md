@@ -23,6 +23,6 @@
 * The next meeting will be held at 17 February 2020 and the topics will be discussed are:
   - Determination of the project technology.
   - Setting up the infrastructure.
-  - Beginning to requirement elicitation.
+  - Beginning to the requirement elicitation.
 
 ***
