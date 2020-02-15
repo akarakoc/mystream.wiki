@@ -1,4 +1,4 @@
-The meeting topics and notes will be put here!
+The meeting topics and notes will be put under the navigation bar:
 
 * The meetings will be performed on each Monday.
 * The topics will be discussed on the meeting will be:
@@ -9,5 +9,4 @@ The meeting topics and notes will be put here!
    - Evaluation of the project resource and its planning.
    - Task allocation.
 
-After the meetings both agenda and the meeting report will be published here!
 
