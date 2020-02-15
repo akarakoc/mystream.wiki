@@ -96,9 +96,9 @@ Serialization of these items requires to take 2 considerations into account.
 
 ### Class Definitions
 
-Object
-Activities
-Links and Relationships
+* Object
+* Activities
+* Links and Relationships
 
 ### Property Definitions
 
