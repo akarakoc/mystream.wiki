@@ -18,6 +18,4 @@ The topics of meeting which will be held on 17 February 2020 are:
 * Beginning to the requirement elicitation: The elicitation of the requirements will be began.
 * The tasks that are done at the last week.
 
-Sincerely
-
 ***
