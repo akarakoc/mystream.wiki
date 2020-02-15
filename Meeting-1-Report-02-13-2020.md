@@ -14,9 +14,9 @@
 **Meeting Report:**
 * The repository page will be created and the necessary configurations will be made by all the contributors.
 * The research will be made by the all contributors and the report delegation is made like that:
-  - W3C Web Annotation Model Report : Ali Karakoç
-  - W3C Activity Stream Model Report : Melike Ateş Karayol
-  - Wİkidata Report: Tutku Bayrı
+  - **W3C Web Annotation Model Report :** Ali Karakoç
+  - **W3C Activity Stream Model Report :** Melike Ateş Karayol
+  - **Wİkidata Report:** Tutku Bayrı
 * The reports will be review by all the contributors.
 * Github wiki will be organized and all information related the project will be documented on there.
 * Issues, labels, project and milestones will be organized.
