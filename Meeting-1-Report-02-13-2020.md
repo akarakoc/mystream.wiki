@@ -21,7 +21,7 @@
 * Github wiki will be organized and all information related to the project will be documented on there.
 * Issues, labels, project and milestones will be organized.
 * The next meeting will be held at 17 February 2020 and the topics will be discussed are:
-  - Determination of the project technology.
+  - Determining of the project technology.
   - Setting up the infrastructure.
   - Beginning to the requirement elicitation.
 
