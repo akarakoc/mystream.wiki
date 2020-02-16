@@ -7,7 +7,7 @@ If you have any question please open issue with "question" label or contact with
 *  Contributors:
    - [Ali Karakoç](https://github.com/akarakoc)<br>
    - [Melike Ateş Karayol](https://github.com/mateskarayol)<br>
-   - [Tutku Bayrı](https://github.com/tutkubayri)
+   - [Sevgi Tutku Bayrı](https://github.com/tutkubayri)
 
 ***
 ## CONTENTS
