@@ -7,7 +7,7 @@
 **Participants:** 
 - [Ali Karakoç](https://github.com/akarakoc)<br>
 - [Melike Ateş Karayol](https://github.com/mateskarayol)<br>
-- [Tutku Bayrı](https://github.com/tutkubayri)
+- [Sevgi Tutku Bayrı](https://github.com/tutkubayri)
 
 ***
 **Agenda:**
