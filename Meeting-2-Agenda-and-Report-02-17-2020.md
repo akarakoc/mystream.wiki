@@ -26,13 +26,15 @@ The topics of meeting which will be held on 17 February 2020 are:
 * All the contributers discussed about the way that will be followed to create the base of the project. The steps that were listed are:
   - Analysis of details of the project
   - Listing functional and non-functional requirements
-* It is planned that lists of requirements which will be created by all the members will be read and combined next week.
 * It has been discussed whether the project that was done last semester will be adapted or a new project will be created.
+
+For 24 February 2020,
+* It is planned that lists of requirements which will be created by all the members will be read and combined next week.
 * It is planned that an online meeting will be held on this week and the base of the project will be worked on all the members' computers.
 
 ***
 
-**Meeting Report:**
+**Activity items:**
 * All the members will make a list of functional and non-functional requirements of the project.
 * All the members will have a working base of the project on their computers.
 
