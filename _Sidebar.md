@@ -5,5 +5,5 @@ Contents
    - [W3C Activity Stream](https://github.com/akarakoc/SWE574/wiki/Research-on-W3C-Activity-Stream)
 
 * [Meetings:](https://github.com/akarakoc/SWE574/wiki/Meetings)
-   - [02/13/2020]  |  [Agenda](https://github.com/akarakoc/SWE574/wiki/Meeting-1-Agenda-02-13-2020)  |  [Meeting Report](https://github.com/akarakoc/SWE574/wiki/Meeting-1-Report-02-13-2020)
+   - [02/13/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-1-Agenda-and-Report-02-13-2020)
    - [02/17/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-2-Agenda-and-Report-02-17-2020)
