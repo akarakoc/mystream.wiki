@@ -122,6 +122,19 @@ WHERE
 
 ***
 
+### How to Use Data on Wikimedia Projects
+
+To access data we can use parser function extension which is mentioned in [Extension:ParserFunctions].(https://www.mediawiki.org/wiki/Extension:ParserFunctions)
+
+1. We can access directly: ```{{#statements:part of}}``` or ```{{#statements:P361}}``` will give Earth-Moon system (Q18589965) for Earth.
+
+1. We can access arbitrarily: ```{{#statements:author|from=Q35610}}``` will give Arthur Conan Doyle.
+
+Some statements like industry (P452) may have more than one value.
+Values of statements can be texts, images, links and geo-coordinates.
+
+***
+
 **Resources**
 
 * [Wikidata : Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction)
@@ -130,3 +143,4 @@ WHERE
 * [Wikidata - Help : Qualifiers](https://www.wikidata.org/wiki/Help:Qualifiers)
 * [Wikidata - Help : Ranks](https://www.wikidata.org/wiki/Help:Ranks)
 * [Wikidata Query Service](https://query.wikidata.org/)
+* [How to Use Data on Wikimedia Projects](https://www.wikidata.org/wiki/Wikidata:How_to_use_data_on_Wikimedia_projects)
