@@ -28,9 +28,9 @@ The topics of meeting which will be held on 17 February 2020 are:
   - Listing functional and non-functional requirements
 * It has been discussed whether the project that was done last semester will be adapted or a new project will be created.
 
-For 24 February 2020,
-* It is planned that lists of requirements which will be created by all the members will be read and combined next week.
-* It is planned that an online meeting will be held on this week and the base of the project will be worked on all the members' computers.
+The next meeting will be held at 24 February 2020 and the topics will be discussed are:
+* Lists of requirements which will be created by all the members will be read and combined next week.
+* An online meeting will be held on this week and the base of the project will be worked on all the members' computers.
 
 ***
 
