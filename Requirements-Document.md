@@ -32,14 +32,14 @@
 
 |Requirement ID | Requirement Title | Requirement | 
 |--------------|--------|---|
-| **NR-01** | **GUI** | The application should have a User interface that shows all of the interactions. |
-| **NR-02** | **Software-1** | Database and application server should be separated. |
-| **NR-03** | **Software-2** | Credentials should be protected via encryption. |
-| **NR-04** | **Software-3** | Communities, datatypes and posts should be saved identically. |
+| **NR-01** | **GUI** | The application shall have a User interface that shows all of the interactions. |
+| **NR-02** | **Software-1** | Database and application server shall be separated. |
+| **NR-03** | **Software-2** | Credentials shall be protected via encryption. |
+| **NR-04** | **Software-3** | Communities, datatypes and posts shall be saved identically. |
 | **NR-05** | **Software-4** | Posts shall be able to support typical web types (json-ld etc.) |
-| **NR-06** | **Software-5** | Annotations  and activity streams should be stored in a database in W3C format. |
-| **NR-07** | **Communication** | Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via corresponding DB (localhost or remote) port. |
-| **NR-08** | **Hardware** | Application will be hosted on a web server which may be on premise or cloud IaaS. |
-| **NR-09** | **Performance** | The server should handle multiple connections and multiple user interactions with minimum latency and performance issues. |
-| **NR-10** | **Profile page** | There should be profile pages for users. |
-| **NR-11** | **Wikidata** | In order to recommend tags, Wikidata connection should be established. |
+| **NR-06** | **Software-5** | Annotations  and activity streams shall be stored in a database in W3C format. |
+| **NR-07** | **Communication** | Users shall be able to communicate with the application over HTTP/HTTPS ports. Also application and database shall connect via corresponding DB (localhost or remote) port. |
+| **NR-08** | **Hardware** | Application shall be hosted on a web server which may be on premise or cloud IaaS. |
+| **NR-09** | **Performance** | The server shall handle multiple connections and multiple user interactions with minimum latency and performance issues. |
+| **NR-10** | **Profile page** | There shall be profile pages for users. |
+| **NR-11** | **Wikidata** | In order to recommend tags, Wikidata connection shall be established. |
