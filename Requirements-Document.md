@@ -3,40 +3,40 @@
 | **Requirement Title** | Register |
 | **Requirement** | Users shall register to the system. |
 
-Requirement ID	FR 2
+| Requirement ID |FR 2 |
 |--------------|--------|
-Requirement Title	Login
-Requirement	Registered users shall login to the system
+| Requirement Title | Login |
+| Requirement |	Registered users shall login to the system. |
 
-Requirement ID	FR 3
+| Requirement ID | FR 3 |
 |--------------|--------|
-Requirement Title	Community-1
-Requirement	Registered users shall create communities
+| Requirement Title | Community-1 |
+| Requirement | Registered users shall create communities. |
 
-Requirement ID	FR 4
+| Requirement ID | FR 4 |
 |--------------|--------|
-Requirement Title	Community-2
-Requirement	Registered users shall join the communities
+| Requirement Title | Community-2 |
+| Requirement | Registered users shall join the communities. |
 
-Requirement ID	FR 5
+| Requirement ID | FR 5 |
 |--------------|--------|
-Requirement Title	Community-3
-Requirement	Community owners shall modify the community
+| Requirement Title | Community-3 |
+| Requirement |	Community owners shall modify the community. |
 
-Requirement ID	FR 6
+| Requirement ID | FR 6 |
 |--------------|--------|
-Requirement Title	Community-4
-Requirement	Community owners shall delete the community
+| Requirement Title | Community-4 |
+| Requirement | Community owners shall delete the community. |
 
-Requirement ID	FR 7
+| Requirement ID | FR 7 |
 |--------------|--------|
-Requirement Title	Datatype-1
-Requirement	Authorized users or community owners shall create datatypes
+| Requirement Title | Datatype-1 |
+| Requirement | Authorized users or community owners shall create datatypes. |
 
-Requirement ID	FR 8
+| Requirement ID | FR 8 |
 |--------------|--------|
-Requirement Title	Datatype-2
-Requirement	Authorized users or community owners shall modify the related datatypes
+| Requirement Title | Datatype-2 |
+| Requirement | Authorized users or community owners shall modify the related datatypes. |
 
 
 Requirement ID	FR 9
