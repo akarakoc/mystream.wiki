@@ -7,5 +7,5 @@ Contents
    - [02/13/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-1-Agenda-and-Report-02-13-2020)
    - [02/17/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-2-Agenda-and-Report-02-17-2020)
 
-* [Mystream Project Documentation](https://github.com/akarakoc/mystream/wiki/Project-Documentation)
+* [Mystream Project Documentation](https://github.com/akarakoc/mystream/wiki/Mystream-Project-Documentation)
    - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Requirements-Document)
