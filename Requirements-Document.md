@@ -2,167 +2,45 @@
 # FUNCTIONAL REQUIREMENTS
 ***
 
-| Requirement ID | FR 1 |
-|--------------|--------|
-| **Requirement Title** | Browse |
-| **Requirement** | Users shall browse the application without registering. |
-
-| Requirement ID | FR 2 |
-|--------------|--------|
-| **Requirement Title** | Register |
-| **Requirement** | Users shall register to the system. |
-
-| Requirement ID |FR 3 |
-|--------------|--------|
-| **Requirement Title** | Login |
-| **Requirement** | Registered users shall login to the system. |
-
-| Requirement ID | FR 4 |
-|--------------|--------|
-| **Requirement Title** | Community-1 |
-| **Requirement** | Registered users shall create communities. |
-
-| Requirement ID | FR 5 |
-|--------------|--------|
-| **Requirement Title** | Community-2 |
-| **Requirement** | Registered users shall join the communities. |
-
-| Requirement ID | FR 6 |
-|--------------|--------|
-| **Requirement Title** | Community-3 |
-| **Requirement** | Community owners shall modify the community that they created. |
-
-| Requirement ID | FR 7 |
-|--------------|--------|
-| **Requirement Title** | Community-4 |
-| **Requirement** | Community owners shall delete the community that they created. |
-
-| Requirement ID | FR 8 |
-|--------------|--------|
-| **Requirement Title** | Posttype-1 |
-| **Requirement** | Authorized users or community owners shall create posttypes. |
-
-| Requirement ID | FR 9 |
-|--------------|--------|
-| **Requirement Title** | Posttype-2 |
-| **Requirement** | Authorized users or community owners shall modify the related posttypes. |
-
-
-| Requirement ID | FR 10 |
-|--------------|--------|
-| **Requirement Title** | Posttype-3 |
-| **Requirement** | Authorized users or community owners shall delete the related posttypes. |
-
-| Requirement ID | FR 11 |
-|--------------|--------|
-| **Requirement Title** | Posts-1 |
-| **Requirement** | Authorized users or community owners shall add posts with related posttypes. |
-
-| Requirement ID | FR 12 |
-|--------------|--------|
-| **Requirement Title** | Posts-2 |
-| **Requirement** | Authorized users or community owners shall delete their own posts with related posttype. |
-
-| Requirement ID | FR 13 |
-|--------------|--------|
-| **Requirement Title** | Posts-3 |
-| **Requirement** | Authorized users or community owners shall modify the status of a reported complaint. |
-
-| Requirement ID | FR 14 |
-|--------------|--------|
-| **Requirement Title** | Posts-4 |
-| **Requirement** | Authorized users or community owners shall make advanced search with semantic data. |
-
-| Requirement ID | FR 15 |
-|--------------|--------|
-| **Requirement Title** | Posts-5 |
-| **Requirement** | Authorized users or community owners shall make comments on posts. |
-
-| Requirement ID | FR 16 |
-|--------------|--------|
-| **Requirement Title** | Posts-6 |
-| **Requirement** | Authorized users or community owners shall make advanced search with semantic data. |
-
-| Requirement ID | FR 17 |
-|--------------|--------|
-| **Requirement Title** | Posts-7 |
-| **Requirement** | Authorized users or community owners shall flag inappropriate posts. |
-
-| Requirement ID | FR 18 |
-|--------------|--------|
-| **Requirement Title** | Posts-8 |
-| **Requirement** | Authorized users or community owners shall create audio versions of posts. |
-
-| Requirement ID | FR 19 |
-|--------------|--------|
-| **Requirement Title** | Posts-9 |
-| **Requirement** | Authorized users or community owners shall add related information for tips, hints, people and organizations to posts. |
-
-| Requirement ID | FR 20 |
-|--------------|--------|
+|Requirement ID | Requirement Title | Requirement | 
+|--------------|--------|---|
+| **FR-01** | Browse | Users shall be able to browse the application without registering. |
+| **FR-02** | Register | Users shall be able to register to the system. |
+| **FR-03** | Login | Registered users shall be able to login to the system. |
+| **FR-04** | Community-1 | Registered users shall be able to create communities. | 
+| **FR-05** | Community-2 | Registered users shall be able to join the communities. |
+| **FR-06** | Community-3 | Community owners shall be able to modify the community that they created. |
+| **FR-07** | Community-4 | Community owners shall be able to delete the community that they created. |
+| **FR-08** | Posttype-1 | Authorized users or community owners shall be able to create posttypes. |
+| **FR-09** | Posttype-2 | Authorized users or community owners shall be able to modify the related posttypes. |
+| **FR-10** | Posttype-3 | Authorized users or community owners shall be able to delete the related posttypes. |
+| **FR-11** | Posts-1 | Authorized users or community owners shall be able to add posts with related posttypes. |
+| **FR-12** | Posts-2 | Authorized users or community owners shall be able to delete their own posts with related posttype. |
+| **FR-13** | Posts-3 | Authorized users or community owners shall be able to modify the status of a reported complaint. |
+| **FR-14** | Posts-4 | Authorized users or community owners shall be able to make advanced search with semantic data. |
+| **FR-15** | Posts-5 | Authorized users or community owners shall be able to make comments on posts. |
+| **FR-16** | Posts-6 | Authorized users or community owners shall be able to make advanced search with semantic data. |
+| **FR-17** | Posts-7 | Authorized users or community owners shall be able to flag inappropriate posts. |
+| **FR-18**| Posts-8 | Authorized users or community owners shall be able to create audio versions of posts. |
+| **FR-19** | Posts-9 | Authorized users or community owners shall be able to add related information for tips, hints, people and organizations to posts. |
 | **Requirement Title** | Semantic Tag |
-| **Requirement** | Authorized users or community owners shall make semantic tag for Communities, Posttypes and Posts. |
-
-| Requirement ID | FR 21 |
-|--------------|--------|
-| **Requirement Title** | Subscriptions |
-| **Requirement** | Authorized users or community owners shall subscribe to posts, types of posts and get notifications. |
+| **FR-20** | Semantic Tag | Authorized users or community owners shall be able to make semantic tag for Communities, Posttypes and Posts. |
+| **FR-21**| Subscriptions | Authorized users or community owners shall be able to subscribe to posts, types of posts and get notifications. |
 
 ***
 # NON-FUNCTIONAL REQUIREMENTS
 ***
 
-| Requirement ID | NR 1 |
-|--------------|--------|
-| **Requirement Title** | GUI |
-| **Requirement** | The application should have a User interface that shows all of the interactions. |
-
-| Requirement ID | NR 2 |
-|--------------|--------|
-| **Requirement Title** | Software-1 |
-| **Requirement** | Database and application server should be separated. |
-
-| Requirement ID | NR 3 |
-|--------------|--------|
-| **Requirement Title** | Software-2 |
-| **Requirement** | Credentials should be protected via encryption. |
-
-| Requirement ID | NR 4 |
-|--------------|--------|
-| **Requirement Title** | Software-3 |
-| **Requirement** | Communities, datatypes and posts should be saved identically. |
-
-| Requirement ID | NR 5 |
-|--------------|--------|
-| **Requirement Title** | Software-4 |
-| **Requirement** | Posts shall support typical web types (json-ld etc.) |
-
-| Requirement ID | NR 6 |
-|--------------|--------|
-| **Requirement Title** | Software-5 |
-| **Requirement** | Annotations  and activity streams should be stored in a database in W3C format. |
-
-| Requirement ID | NR 7 |
-|--------------|--------|
-| **Requirement Title** | Communication |
-| **Requirement** | Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via corresponding DB (localhost or remote) port. |
-
-| Requirement ID | NR 8 |
-|--------------|--------|
-| **Requirement Title** | Hardware |
-| **Requirement** | Application will be hosted on a web server which may be on premise or cloud IaaS. |
-
-| Requirement ID | NR 9 |
-|--------------|--------|
-| **Requirement Title** | Performance |
-| **Requirement** | The server should handle multiple connections and multiple user interactions with minimum latency and performance issues. |
-
-| Requirement ID | NR 10 |
-|--------------|--------|
-| **Requirement Title** | Profile page |
-| **Requirement** | There should be profile pages for users. |
-
-| Requirement ID | NR 11 |
-|--------------|--------|
-| **Requirement Title** | Wikidata |
-| **Requirement** | In order to recommend tags, Wikidata connection should be established. |
+|Requirement ID | Requirement Title | Requirement | 
+|--------------|--------|---|
+| **NR-01** | GUI | The application should have a User interface that shows all of the interactions. |
+| **NR-02** | Software-1 | Database and application server should be separated. |
+| **NR-03** | Software-2 | Credentials should be protected via encryption. |
+| **NR-04** | Software-3 | Communities, datatypes and posts should be saved identically. |
+| **NR-05** | Software-4 | Posts shall be able to support typical web types (json-ld etc.) |
+| **NR-06** | Software-5 | Annotations  and activity streams should be stored in a database in W3C format. |
+| **NR-07** | Communication | Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via corresponding DB (localhost or remote) port. |
+| **NR-08** | Hardware | Application will be hosted on a web server which may be on premise or cloud IaaS. |
+| **NR-09** | Performance | The server should handle multiple connections and multiple user interactions with minimum latency and performance issues. |
+| **NR-10** | Profile page | There should be profile pages for users. |
+| **NR-11** | Wikidata | In order to recommend tags, Wikidata connection should be established. |
