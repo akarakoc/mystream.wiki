@@ -1,11 +1,11 @@
 Contents
-* [Researches:](https://github.com/akarakoc/SWE574/wiki/Researches)
+* [Researches](https://github.com/akarakoc/SWE574/wiki/Researches)
    - [Web Annotation Model](https://github.com/akarakoc/SWE574/wiki/Research-on-Web-Annotation-Model)<br>
    - [Wikidata](https://github.com/akarakoc/SWE574/wiki/Research-on-Wikidata)<br>
    - [W3C Activity Stream](https://github.com/akarakoc/SWE574/wiki/Research-on-W3C-Activity-Stream)
-* [Meetings:](https://github.com/akarakoc/SWE574/wiki/Meetings)
+* [Meetings](https://github.com/akarakoc/SWE574/wiki/Meetings)
    - [02/13/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-1-Agenda-and-Report-02-13-2020)
    - [02/17/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-2-Agenda-and-Report-02-17-2020)
 
-* [Project Documentation:](https://github.com/akarakoc/mystream/wiki/Project-Documentation)
+* [Mystream Project Documentation](https://github.com/akarakoc/mystream/wiki/Project-Documentation)
    - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Requirements-Document)
