@@ -1,7 +1,7 @@
 | Requirement ID	| FR 1 |
 |--------------|--------|
-| Requirement Title | Register |
-|Requirement | Users shall register to the system. |
+| **Requirement Title** | Register |
+| **Requirement** | Users shall register to the system. |
 
 Requirement ID	FR 2
 Requirement Title	Login
