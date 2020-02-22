@@ -1,3 +1,7 @@
+***
+# FUNCTIONAL REQUIREMENTS
+***
+
 | Requirement ID | FR 1 |
 |--------------|--------|
 | **Requirement Title** | Register |
@@ -30,51 +34,78 @@
 
 | Requirement ID | FR 7 |
 |--------------|--------|
-| Requirement Title | Datatype-1 |
-| Requirement | Authorized users or community owners shall create datatypes. |
+| Requirement Title | Posttype-1 |
+| Requirement | Authorized users or community owners shall create posttypes. |
 
 | Requirement ID | FR 8 |
 |--------------|--------|
-| Requirement Title | Datatype-2 |
-| Requirement | Authorized users or community owners shall modify the related datatypes. |
+| Requirement Title | Posttype-2 |
+| Requirement | Authorized users or community owners shall modify the related Posttypes. |
 
 
 | Requirement ID | FR 9 |
 |--------------|--------|
-| Requirement Title | Datatype-3 |
-| Requirement | Authorized users or community owners shall delete the related datatypes. |
+| Requirement Title | Posttype-3 |
+| Requirement | Authorized users or community owners shall delete the related posttypes. |
 
 | Requirement ID | FR 10 |
 |--------------|--------|
-| Requirement Title | Datatype-4 |
-| Requirement | Authorized users or community owners shall add primitive types. |
+| Requirement Title | Post-1 |
+| Requirement | Authorized users or community owners shall add posts with related posttypes. |
 
 | Requirement ID | FR 11 |
 |--------------|--------|
-| Requirement Title | Datatype-5 |
-| Requirement | Authorized users or community owners shall modify the primitive types. |
+| Requirement Title | Post-2 |
+| Requirement | Authorized users or community owners shall delete their own posts with related posttype. |
 
 | Requirement ID | FR 12 |
 |--------------|--------|
-| Requirement Title | Datatype-6 |
-| Requirement | Authorized users or community owners shall delete the primitive types. |
+| Requirement Title | Post-3 |
+| Requirement | Authorized users or community owners shall modify the status of a reported complaint |
 
 | Requirement ID | FR 13 |
 |--------------|--------|
-| Requirement Title | Post-1 |
-| Requirement | Authorized users or community owners shall add posts with related datatype. |
+| Requirement Title | Post-4 |
+| Requirement | Authorized users or community owners shall make advanced search with semantic data. |
 
 | Requirement ID | FR 14 |
 |--------------|--------|
-| Requirement Title | Post-2 |
-| Requirement | Authorized users or community owners shall delete their own posts with related datatype. |
+| Requirement Title | Post-5 |
+| Requirement | Authorized users or community owners shall make comments on posts. |
 
 | Requirement ID | FR 15 |
 |--------------|--------|
-| Requirement Title | Advanced search |
-| Requirement | Authorized users shall search posts by each fields and wikidata tags. |
+| Requirement Title | Post-6 |
+| Requirement | Authorized users or community owners shall make advanced search with semantic data. |
 
-1.2.	Non-Functional Requirements
+| Requirement ID | FR 16 |
+|--------------|--------|
+| Requirement Title | Post-7 |
+| Requirement | Authorized users or community owners shall flag inappropriate posts. |
+
+| Requirement ID | FR 17 |
+|--------------|--------|
+| Requirement Title | Post-8 |
+| Requirement | Authorized users or community owners shall create audio versions of posts |
+
+| Requirement ID | FR 18 |
+|--------------|--------|
+| Requirement Title | Post-9 |
+| Requirement | Authorized users or community owners shall add related information for tips, hints, people and organizations to posts |
+
+| Requirement ID | FR 19 |
+|--------------|--------|
+| Requirement Title | Semantic Tag |
+| Requirement | Authorized users or community owners shall make semantic tag for Communities, Posttypes and Posts. |
+
+| Requirement ID | FR 20 |
+|--------------|--------|
+| Requirement Title | Subscriptions |
+| Requirement | Authorized users or community owners shall subscribe to posts, types of posts and get notifications. |
+
+***
+# NON-FUNCTIONAL REQUIREMENTS
+***
 
 | Requirement ID | NR 1 |
 |--------------|--------|
@@ -98,25 +129,35 @@
 
 | Requirement ID | NR 5 |
 |--------------|--------|
+| Requirement Title | Software-4 |
+| Requirement | Posts shall support typical web types (json-ld etc.) |
+
+| Requirement ID | NR 6 |
+|--------------|--------|
+| Requirement Title | Software-5 |
+| Requirement | Annotations  and activity streams should be stored in a database in W3C format. |
+
+| Requirement ID | NR 7 |
+|--------------|--------|
 | Requirement Title | Communication |
 | Requirement | Users will communicate with the application over HTTP/HTTPS ports. Also application and database will connect via corresponding DB (localhost or remote) port. |
 
-| Requirement ID | NR 6 |
+| Requirement ID | NR 8 |
 |--------------|--------|
 | Requirement Title | Hardware |
 | Requirement | Application will be hosted on a web server which may be on premise or cloud IaaS. |
 
-| Requirement ID | NR 7 |
+| Requirement ID | NR 9 |
 |--------------|--------|
 | Requirement Title | Performance |
 | Requirement | The server should handle multiple connections and multiple user interactions with minimum latency and performance issues. |
 
-| Requirement ID | NR 8 |
+| Requirement ID | NR 10 |
 |--------------|--------|
 | Requirement Title | Profile page |
 | Requirement | There should be  profile pages for users. |
 
-| Requirement ID | NR 9 |
+| Requirement ID | NR 11 |
 |--------------|--------|
 | Requirement Title | Wikidata |
 | Requirement | In order to recommend tags wikidata connection should be established. |
