@@ -1,6 +1,7 @@
-***
-# FUNCTIONAL REQUIREMENTS
-***
+
+##  SOFTWARE PROJECT REQUIREMENTS 
+
+###  FUNCTIONAL REQUIREMENTS
 
 |Requirement ID | Requirement Title | Requirement | 
 |--------------|--------|---|
@@ -39,9 +40,8 @@
 |    **FR-33**    |    **Stream-2**    |    Authorized users or community owners shall be able to subscribe to posts and get notifications when the post is updated, deleted, commented, liked or flagged.     |    
 |    **FR-34**    |    **Report-1**    |    Community owners shall be able to see generate reports containing post information in community.     |    
 
-***
-# NON-FUNCTIONAL REQUIREMENTS
-***
+
+###   NON-FUNCTIONAL REQUIREMENTS
 
 |Requirement ID | Requirement Title | Requirement | 
 |--------------|--------|---|
