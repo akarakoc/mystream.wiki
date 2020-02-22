@@ -1,4 +1,3 @@
-***
 ###  _Content_
 ***
 [**_Researches_**](https://github.com/akarakoc/SWE574/wiki/Researches)
