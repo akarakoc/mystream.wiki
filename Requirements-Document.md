@@ -1,4 +1,4 @@
-| Requirement ID	| FR 1 |
+| Requirement ID | FR 1 |
 |--------------|--------|
 | **Requirement Title** | Register |
 | **Requirement** | Users shall register to the system. |
