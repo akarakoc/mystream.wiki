@@ -160,7 +160,7 @@
 | Requirement ID | NR 10 |
 |--------------|--------|
 | **Requirement Title** | Profile page |
-| **Requirement** | There should be user-specific profile pages for users. |
+| **Requirement** | There should be profile pages for users. |
 
 | Requirement ID | NR 11 |
 |--------------|--------|
