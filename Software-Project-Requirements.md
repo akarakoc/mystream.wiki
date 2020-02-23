@@ -14,21 +14,18 @@
 |    **FR-7**    |    **Community-4**    |    Community owners shall be able to delete the community that they created.    |    
 |    **FR-8**    |    **PostType-1**    |    Authorized users or community owners shall be able to create posttypes via information of Post Type Name, Explanation, Semantic Tags and other fields with types String, Number, Enumeration, Image, Geolocation and Audio.    |    
 |    **FR-9**    |    **PostType-2**    |    Authorized users or community owners shall be able to create enumerated types for communities to provide limited value list for fields in post types.     |    
-|    **FR-10**    |    **PostType-3**    |    Authorized users or community owners shall be able to add fields with types String, Number, Enumeration, Image, Geolocation and Audio to post types that they created. |    
-|    **FR-11**    |    **PostType-4**    |    
-Community owners shall be able to modify the posttypes in their communities.    |    
+|    **FR-10**    |    **PostType-3**    |    Authorized users or community owners shall be able to add fields with types String, Number, Enumeration, Image, Geolocation and Audio to post types that they created.      | 
+|    **FR-11**    |    **PostType-4**    |    Community owners shall be able to modify the posttypes in their communities.    |   
 |    **FR-12**    |    **PostType-5**    |    Authorized users shall be able to modify the posttypes that they created.    |    
-|    **FR-13**    |    **PostType-6**    | 
-Community owners shall be able to delete the posttypes in their communities.    |   
+|    **FR-13**    |    **PostType-6**    |    Community owners shall be able to delete the posttypes in their communities.    |
  |   **FR-14**    |    **PostType-7**    |    Authorized users shall be able to delete the posttypes that they created.    |    
 |    **FR-15**    |    **PostType-8**    |    Authorized users or community owners shall be able to create enumerated types for communities to provide limited value list for fields in post types.     |    
 |    **FR-16**    |    **Post-1**    |    Authorized users or community owners shall be able to create posts with related posttypes.    |    
 |    **FR-17**    |    **Post-2**    |    Authorized users or community owners shall be able to modify their own posts.    |    
 |    **FR-18**    |    **Post-3**    |    Authorized users or community owners shall be able to delete their own posts.    |    
 |    **FR-19**    |    **Post-4**    |    Authorized users or community owners shall be able to save value for automatically added fields namely Post Title, Explanation and Semantic Tags on post types.     |    
-|    **FR-20**    |    **Post-5**    |    Authorized users or community owners shall be able to create post for Complaint Post Type supported by system for all communities as default.    |    
+|    **FR-20**    |    **Post-5**    |    Authorized users or community owners shall be able to create post for Complaint Post Type supported by system for all communities as default. |   
 |    **FR-21**    |    **Post-6**    |    Community owners shall be able to modify the status of a reported complaint in their communities by Fixed, Wont Fixed, In Progress.     |
-|    
 |    **FR-22**    |    **Post-7**    |    Authorized users shall be able to modify the status of their reported complaints by Fixed, Wont Fixed, In Progress.     |
 |    **FR-23**    |    **SemanticTag-1**    |    Authorized users or community owners shall be able to search for semantic tags via keyword while creating posts.    |    
 |    **FR-24**    |    **SemanticTag-2**    |    Authorized users or community owners shall be able to add multiple semantic tags while creating posts.    |    
