@@ -70,7 +70,8 @@
 
 - Community deletion
 When community is deleted, 
-alternative operations 
+alternative operations:
+
 1 -  community might be flagged as inactive and related posts and post types are not deleted but they can be seen in the system, however system does not allow users to make any operation.
 
 2 - community, related post types and posts could be flagged as deleted on the system and they could not be visible on the system.
