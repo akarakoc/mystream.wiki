@@ -1,5 +1,9 @@
 ***
+<p align="center">
+  <img src="https://github.com/akarakoc/SWE574/blob/master/items/46acde53-e815-431a-ba96-e5230f2f7ee1_200x200.png">
+</p>
 
+***
 This is the wiki page of the project!
 
 For the project, you can find the related information on this page.
