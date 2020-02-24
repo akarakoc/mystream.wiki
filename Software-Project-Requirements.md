@@ -13,7 +13,7 @@
 |    **FR-6**    |    **Community-3**    |    Community owners shall be able to modify the community that they created.    |    
 |    **FR-7**    |    **Community-4**    |    Community owners shall be able to delete the community that they created.    |    
 |    **FR-8**    |    **PostType-1**    |    Authorized users or community owners shall be able to create posttypes via information of Post Type Name, Explanation, Semantic Tags and other fields with types String, Number, Enumeration, Image, Geolocation and Audio.    |    
-|    **FR-9**    |    **PostType-2**    |    Authorized users or community owners shall be able to create enumerated types for communities to provide limited value list for fields in post types.     |    
+|    **FR-9**    |    **PostType-2**    |    Authorized users or community owners shall be able to create community specific enumerated types for communities to provide limited value list for fields in post types.     |    
 |    **FR-10**    |    **PostType-3**    |    Authorized users or community owners shall be able to add fields with types String, Number, Enumeration, Image, Geolocation and Audio to post types that they created.      | 
 |    **FR-11**    |    **PostType-4**    |    Community owners shall be able to modify the posttypes in their communities.    |   
 |    **FR-12**    |    **PostType-5**    |    Authorized users shall be able to modify the posttypes that they created.    |    
@@ -64,3 +64,29 @@
 ### Questions
 
 ***1** Shall all logged in users be able to comment all posts belonging to all communities or just users attended to the community ?
+
+
+***2** How does the system behave in delete operations ?
+
+- Community deletion
+When community is deleted, 
+1 -  community might be flagged as inactive and related posts and post types are not deleted but they can be seen in the system, however system does not allow users to make any operation.
+
+2 - community, related post types and posts could be flagged as deleted on the system and they could not be visible on the system.
+
+- Post type deletion
+  system would flag the post type as inactive and does not allow users to create new post with this type, however old posts could be seen by users.  
+
+- post type update 
+  new post type is created as version 2 and previous posts could be seen with the template of version 1 and new posts are created with version 2 template.
+
+- Post deletion
+
+ post and its comments  are flagged as deleted on the system and could be seen by users.
+
+- Comment deletion
+
+  comment is flagged as deleted on the system and could not be seen by users. 
+
+
+***3** Does the system support unlike operation for comments and posts ?
