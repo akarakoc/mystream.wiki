@@ -29,7 +29,7 @@
 |    **FR-22**    |    **Post-7**    |    Authorized users shall be able to modify the status of their reported complaints by Fixed, Wont Fixed, In Progress.     |
 |    **FR-23**    |    **SemanticTag-1**    |    Authorized users or community owners shall be able to search for semantic tags via keyword while creating posts.    |    
 |    **FR-24**    |    **SemanticTag-2**    |    Authorized users or community owners shall be able to add multiple semantic tags while creating posts.    |    
-|    **FR-25**    |    **Comment-1**    |   *1 Authorized users or community owners shall be able to make comments on posts.    |    
+|    **FR-25**    |    **Comment-1**    |   ***1** Authorized users or community owners shall be able to make comments on posts.    |    
 |    **FR-26**    |    **Comment-2**    |    Writer of comment or community owners shall be able to update comments on posts.    |    
 |    **FR-27**    |    **Comment-3**    |    Writer of comment or community owners shall be able to delete comments on posts.    |    
 |    **FR-28**    |    **Flagging-1**    |    Authorized users or community owners shall be able to flag inappropriate posts.    |    
@@ -63,4 +63,4 @@
 
 ### Questions
 
-*1 Shall all logged in users be able to comment all posts belonging to all communities or just users attended to the community ?
+***1** Shall all logged in users be able to comment all posts belonging to all communities or just users attended to the community ?
