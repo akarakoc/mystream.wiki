@@ -69,6 +69,7 @@
 ***2** How does the system behave in delete operations ?
 
 - Community deletion
+
 When community is deleted, 
 alternative operations:
 
