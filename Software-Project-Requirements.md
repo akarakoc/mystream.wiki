@@ -68,26 +68,26 @@
 
 ***2** How does the system behave in delete operations ?
 
-- Community deletion
+1- Community deletion
 
 When community is deleted, 
 alternative operations:
 
-1 -  community might be flagged as inactive and related posts and post types are not deleted but they can be seen in the system, however system does not allow users to make any operation.
+a -  community might be flagged as inactive and related posts and post types are not deleted but they can be seen in the system, however system does not allow users to make any operation.
 
-2 - community, related post types and posts could be flagged as deleted on the system and they could not be visible on the system.
+b - community, related post types and posts could be flagged as deleted on the system and they could not be visible on the system.
 
-- Post type deletion
-  system would flag the post type as inactive and does not allow users to create new post with this type, however old posts could be seen by users.  
-
-- post type update 
+2 - Post type deletion
+  system would flag the post type as inactive and does not allow users to create new post with this type, however old posts could be seen by users. 
+ 
+3 - Post type update 
   new post type is created as version 2 and previous posts could be seen with the template of version 1 and new posts are created with version 2 template.
 
-- Post deletion
+4 - Post deletion
 
  post and its comments  are flagged as deleted on the system and could be seen by users.
 
-- Comment deletion
+5 - Comment deletion
 
   comment is flagged as deleted on the system and could not be seen by users. 
 
