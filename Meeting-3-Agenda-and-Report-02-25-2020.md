@@ -13,10 +13,10 @@
 **Agenda:**
 
 The topics of meeting which will be held on 25 February 2020 are:
-1.  Disscuss about the requirements and process behind on delete and update operations.
-2.  Make search for libraries and APIs to implement new requirements ( Web Annotation, Wiki Data, Activity Streams ).
-3.  Determine mockup design tool for next week task and assign mockups of GUI to group members. ( Professor states that significant data should be presented in mockups ! )
-4.  Start for demo application.
+1.  Discussing about the requirements and process behind on delete and update operations.
+2.  Making search for libraries and APIs to implement new requirements ( Web Annotation, Wiki Data, Activity Streams ).
+3.  Determining mockup design tool for next week task and assign mockups of GUI to group members. ( Professor states that significant data should be presented in mockups ! )
+4.  Starting for demo application.
 
 ***
 
