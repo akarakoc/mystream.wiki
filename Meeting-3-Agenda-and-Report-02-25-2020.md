@@ -22,15 +22,10 @@ The topics of meeting which will be held on 25 February 2020 are:
 
 **Discussion:**
 
-1. 
-2. 
-3. 
 
 ***
 
 **Activity items:**
-1. 
-2. 
 
 
 ***
