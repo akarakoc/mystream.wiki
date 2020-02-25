@@ -24,6 +24,7 @@ If you have any question please open issue with "question" label or contact with
 * [Meetings:](https://github.com/akarakoc/SWE574/wiki/Meetings)
    - [02/13/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-1-Agenda-and-Report-02-13-2020)
    - [02/17/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-2-Agenda-and-Report-02-17-2020)
+   - [02/25/2020]  |  [Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-3-Agenda-and-Report-02-25-2020)
 
 ***
 ## USEFUL RESOURCES
