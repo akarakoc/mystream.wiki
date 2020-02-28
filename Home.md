@@ -1,6 +1,6 @@
 ***
 <p align="center">
-  <img src="https://github.com/akarakoc/SWE574/blob/master/items/46acde53-e815-431a-ba96-e5230f2f7ee1_200x200.png">
+  <img src="https://github.com/akarakoc/SWE574/blob/master/items/LogoDark.png">
 </p>
 
 ***
