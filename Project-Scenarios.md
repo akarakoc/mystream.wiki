@@ -1,0 +1,21 @@
+## Project Scenarios
+| Scenario Title      | Adding new web annotation to post | 
+|---------------------|-----------------------------------|
+| Scenario Id         | SC-ANNO-1                         |
+| User                | melikeateskarayol                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. Community, post and post type is ready.  |
+|                     | 2. User was subscribed to the community. |
+| Actions             | 1. User opens Home page. |
+|                     | 1.1. User scrolls to the post s/he wants to annotate. |
+|                     | 1.2. User selects and highlight the text s/he wants to indicate as annotation label.  |
+|                     | 2. Create Annotation Popup is showed on page.  |
+|                     | 2.1. User selects the Annotation Type from list of Text, Image, Audio.   |
+|                     | 2.2. User enters annotation target URI as a link for Text, Image or Audio.   |
+|                     | 2.3. User clicks on Confirm Button. |
+|                     | 2.4. Popup is closed and highlighted text as showed underlined. |
+|                     | 3. User clicks on the highlighted text on the post. |
+|                     | 2.1. Related link opens in a new tab on browser. |
+| Acceptance Criteria | 1. Annotated text should be showed as underlined to indicate that the is an annotation actually. |
+|                     | 2. When user clicks on the annotated text, related link should be opened on a new tab on browser successfully. |
+
