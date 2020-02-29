@@ -4,8 +4,9 @@
 | Scenario Id         | SC-ANNO-1                         |
 | User                | melikeateskarayol                 |
 | Role                | Community Member                  |
-| Precondition/s      | 1. Community, post and post type is ready.  |
-|                     | 2. User was subscribed to the community. |
+| Precondition/s      | 1. Community, post and post type has created before..  |
+|                     | 2. User has subscribed to the community. |
+|                     | 2. User has logged in. |
 | Actions             | 1. User opens Home page. |
 |                     | 1.1. User scrolls to the post s/he wants to annotate. |
 |                     | 1.2. User selects and highlight the text s/he wants to indicate as annotation label.  |
