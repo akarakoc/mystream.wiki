@@ -65,3 +65,21 @@
 
 
 ***
+
+
+| Scenario Title      | Receiving notification for related actions on related items   | 
+|---------------------|---------------------------------------------------------------|
+|   Scenario Id       | SC-ACTV-3                         |
+| User                | melikeateskarayol                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. Community, post and post type has created before..  |
+|                     | 2. User has subscribed to one or multiple communities. |
+|                     | 2. User has logged in. |
+| Actions             | 1. User creates a post on a community. |
+|                     | 2. Another user updates / comments / likes / flags as inappropriate on the community / post type / post / comment user created.  |
+|                     | 3. A notification message is received and number of received notification messages is hown left side of profile message.  |
+|                     | User clicks the number on left side of profile image. |
+|                     | A popup opens and displays last 30 notification messages with continue link |
+|                     | User clicks on continue link and user page is opened to show all activities related to user. |
+| Acceptance Criteria | 1. In case of activities (update, comment, like, inappropriate flagging ) on items (community, post type, post, comment) created by user, a notification is send to the user. |
+
