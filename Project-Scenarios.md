@@ -1,4 +1,9 @@
 ## Project Scenarios
+
+### Scenarios Related To Web Annotation
+
+***
+
 | Scenario Title      | Adding new web annotation to post | 
 |---------------------|-----------------------------------|
 | Scenario Id         | SC-ANNO-1                         |
@@ -21,3 +26,42 @@
 | Acceptance Criteria | 1. Annotated text should be showed as underlined to indicate that the is an annotation actually. |
 |                     | 2. When user clicks on the annotated text, related link should be opened on a new tab on browser successfully. |
 
+
+***
+
+### Scenarios Related To Activity Streams
+
+| Scenario Title      | Showing activities on homepage    | 
+|---------------------|-----------------------------------|
+|   Scenario Id       |   SC-ACTV-1                     |
+| User                | melikeateskarayol                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. Community, post and post type has created before..  |
+|                     | 2. User has subscribed to one or multiple communities. |
+|                     | 2. User has logged in. |
+| Actions             | 1. User opens Home page. |
+|                     | 1.1. Last actions (new subscriptions, new posts, comments on posts, updates on posts and comments ) on communities user has subscribed before in timely descending order. |
+|                     | 2. If user does not scroll on home page in certain time, homepage will be refreshed to show new actions occured at this time period. |
+| Acceptance Criteria | 1. When user opens the homepage, only actions on subscribed communities should be shown not all communities. |
+|                     | 2. When user does not take any action on homepage incertain time, homepage should be refreshed. |
+
+
+
+***
+
+
+
+| Scenario Title      | Showing activities on user page   | 
+|---------------------|-----------------------------------|
+|   Scenario Id       | SC-ACTV-2                         |
+| User                | melikeateskarayol                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. Community, post and post type has created before..  |
+|                     | 2. User has subscribed to one or multiple communities. |
+|                     | 2. User has logged in. |
+| Actions             | 1. User opens Home page. |
+|                     | 2. Last actions by user's herself/himself (new subscriptions, new posts, comments on posts, updates on posts and comments ) on communities has subscribed before in timely descending order. |
+| Acceptance Criteria | 1. When user opens his/her page, only actions taken by the user should be shown. |
+
+
+***
