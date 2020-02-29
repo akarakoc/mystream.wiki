@@ -12,7 +12,7 @@
 ***
 **Agenda:**
 
-The topics of meeting which will be held on 25 February 2020 are:
+The topics of meeting which will be held on DD Month 2020 are:
 1.
 2.
 3.
