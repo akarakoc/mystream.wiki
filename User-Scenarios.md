@@ -107,3 +107,16 @@
 
 
 ***
+
+| Scenario Title      | Searching community, post type and posts    | 
+|---------------------|-----------------------------------|
+|   Scenario Id       |   SC-SRCH-1                     |
+| User                | sevgitutkubayri                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. One or more communities, one or more post types and one or more posts have created before.  |
+|                     | 2. User has logged in. |
+| Actions             | 1. User opens Home page. |
+|                     | 2. User clicks "Search" button. |
+|                     | 2.1. If user wants to search among communities or posts, user will enter a keyword to search among them.  |
+|                     | 2.2. If user wants to search among post types, user will filter data for each field in post type.|
+| Acceptance Criteria | 1. The areas of the form should be filled with appropriate inputs. |
