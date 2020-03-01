@@ -83,3 +83,27 @@
 |                     | User clicks on continue link and user page is opened to show all activities related to user. |
 | Acceptance Criteria | 1. In case of activities (update, comment, like, inappropriate flagging ) on items (community, post type, post, comment) created by user, a notification is send to the user. |
 
+***
+
+### Scenarios Related To Wikidata
+
+| Scenario Title      | Creating post type with semantic tags    | 
+|---------------------|-----------------------------------|
+|   Scenario Id       |   SC-WKDT-1                     |
+| User                | sevgitutkubayri                 |
+| Role                | Community Member                  |
+| Precondition/s      | 1. Community has created before.  |
+|                     | 2. User has owned the community or subscribed to the community. |
+|                     | 3. User has logged in. |
+| Actions             | 1. User opens Home page. |
+|                     | 2. User opens the community page. |
+|                     | 3. User opens the post type creation pop up. |
+|                     | 3.1. User fill the post type creation form. |
+|                     | 3.2. User can select the primitive type and requirement of the feature of the post type. |
+|                     | 3.3. If user clicks "Add primitives" button, an area will be added to the form. |
+|                     | 3.4. If user selects "Enumaration" check box, the area that will be added to the form will be an enumaration. |
+|                     | 4. User saves the post type by clicking "Confirm" button. |
+| Acceptance Criteria | 1. The areas of the form should be filled with appropriate inputs. |
+
+
+***
