@@ -17,3 +17,4 @@
 [**_Mystream Project Documentation_**](https://github.com/akarakoc/mystream/wiki/Mystream-Project-Documentation)
    - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Software-Project-Requirements)
    - [User Scenarios](https://github.com/akarakoc/mystream/wiki/User-Scenarios)
+   - [Mock-up Design](https://github.com/akarakoc/mystream/wiki/Mockup-Design)
