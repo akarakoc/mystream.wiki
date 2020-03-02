@@ -31,6 +31,55 @@
 
 # COMMUNITY-2 #
 
-<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Communities - 2.png">
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Communities%20%E2%80%93%202.png">
+
+***
+***
+
+# POSTTYPES & POSTS #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Datatypes%20%26%20Posts.png">
+
+***
+***
+
+# ADD POSTTYPE #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Add%20Posttype.png">
+
+***
+***
+
+# ADD POST #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Add%20Post.png">
+
+***
+***
+
+# ANNOATION - 1 #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Annotation.png">
+
+***
+***
+
+# ANNOATION - 2 #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Annotation%20%E2%80%93%201.png">
+
+***
+***
+
+# ADVANCED SEARCH #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Search.png">
+
+***
+***
+
+# PROFILE #
+
+<img src="https://github.com/akarakoc/mystream/blob/master/items/mockups/Profile.png">
 
 ***
