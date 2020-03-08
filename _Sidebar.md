@@ -19,3 +19,4 @@
    - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Software-Project-Requirements)
    - [User Scenarios](https://github.com/akarakoc/mystream/wiki/User-Scenarios)
    - [Mock-up Design](https://github.com/akarakoc/mystream/wiki/Mockup-Design)
+   - [Glossary](https://github.com/akarakoc/mystream/wiki/Glossary)
