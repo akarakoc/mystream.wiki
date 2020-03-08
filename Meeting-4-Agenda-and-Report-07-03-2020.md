@@ -35,8 +35,9 @@ The topics of meeting which will be held on 07 March 2020 are:
 **Activity items:**
 | Id | Responsible Member/s | Task Description | Planned Effort (man/hour) | Deadline | 
 |--|----------------------|--------------------|------|--------|
-| 1 | Ali Karakoç.                     |  Reviewing and updating mockups | 5 man/hour | 09-MAR-2020 - Monday |
+| 1 | Ali Karakoç                      |  Reviewing and updating mockups | 5 man/hour | 09-MAR-2020 - Monday |
 | 2 | Tutku Bayrı, Melike Ateş Karayol |  Preparing glossary             | 1 man/hour | 09-MAR-2020 - Monday | 
 | 3 | Melike Ateş Karayol              |  Starting annotation web service| 8 man/hour | 16-MAR-2020 - Monday |
+| 4 | Ali Karakoç                      |  Creating basic views on django project  | 5 man/hour | 16-MAR-2020 - Monday |
 
 ***
