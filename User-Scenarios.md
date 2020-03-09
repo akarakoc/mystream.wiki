@@ -98,12 +98,12 @@
 | Actions             | 1. User opens Home page. |
 |                     | 2. User opens the community page. |
 |                     | 3. User opens the post type creation pop up. |
-|                     | 3.1. User fill the post type creation form. |
+|                     | 3.1. User fill the post type template. |
 |                     | 3.2. User can select the primitive type and requirement of the feature of the post type. |
-|                     | 3.3. If user clicks "Add primitives" button, an area will be added to the form. |
-|                     | 3.4. If user selects "Enumaration" check box, the area that will be added to the form will be an enumaration. |
+|                     | 3.3. If user clicks "Add primitives" button, an area will be added to the template. |
+|                     | 3.4. If user selects "Enumaration" check box, the area that will be added to the template will be an enumaration. |
 |                     | 4. User saves the post type by clicking "Confirm" button. |
-| Acceptance Criteria | 1. The areas of the form should be filled with appropriate inputs. |
+| Acceptance Criteria | 1. The areas of the template should be filled with appropriate inputs. |
 
 
 ***
@@ -119,4 +119,4 @@
 |                     | 2. User clicks "Search" button. |
 |                     | 2.1. If user wants to search among communities or posts, user will enter a keyword to search among them.  |
 |                     | 2.2. If user wants to search among post types, user will filter data for each field in post type.|
-| Acceptance Criteria | 1. The areas of the form should be filled with appropriate inputs. |
+| Acceptance Criteria | 1. The areas of the searching should be filled with appropriate inputs. |
