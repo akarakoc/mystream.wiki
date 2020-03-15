@@ -22,6 +22,7 @@ The topics of meeting which will be held on 11 March 2020 are:
 2. It is stated that in use case diagrams would not contains so many details, more detailed diagram would be prepared as Sequence diagram. 
 3. As a design tool, lucidchart will be used.
 4. Software design diagrams from SWE-573 would be shared between members and they will be checked our before starting new ones.
+5. Tool search will be done in order to track working time. 
 
 
 ***
@@ -35,6 +36,8 @@ The topics of meeting which will be held on 11 March 2020 are:
 | 4 |  Ali Karakoç        |  Class Diagram     | 4 man/hour                | 16-MAR-2020 - Monday |
 | 5 |  Sevgi Tutku Bayrı  |  Sequence Diagram  | 6 man/hour                | 16-MAR-2020 - Monday |
 | 6 |  Melike Ateş Karayol|  Sequence Diagram  | 6 man/hour                | 16-MAR-2020 - Monday |
+| 7 |  Ali Karakoç        |  Time Tracking tool search     | 2 man/hour                | 16-MAR-2020 - Monday |
+
 
 
 
