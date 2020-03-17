@@ -7,6 +7,14 @@
 
 ***
 
+[**_Mystream Project Documentation_**](https://github.com/akarakoc/mystream/wiki/Mystream-Project-Documentation)
+   - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Software-Project-Requirements)
+   - [User Scenarios](https://github.com/akarakoc/mystream/wiki/User-Scenarios)
+   - [Mock-up Design](https://github.com/akarakoc/mystream/wiki/Mockup-Design)
+   - [Glossary](https://github.com/akarakoc/mystream/wiki/Glossary)
+
+***
+
 [**_Meetings_**](https://github.com/akarakoc/SWE574/wiki/Meetings)
    - [02/13/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-1-Agenda-and-Report-02-13-2020)
    - [02/17/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-2-Agenda-and-Report-02-17-2020)
@@ -14,12 +22,3 @@
    - [03/07/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-4-Agenda-and-Report-07-03-2020)
    - [03/11/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-5-Agenda-and-Report-03-11-2020)
    - [03/16/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-6-Agenda-and-Report-03-16-2020)
-
-
-***
-
-[**_Mystream Project Documentation_**](https://github.com/akarakoc/mystream/wiki/Mystream-Project-Documentation)
-   - [Software Project Requirements](https://github.com/akarakoc/mystream/wiki/Software-Project-Requirements)
-   - [User Scenarios](https://github.com/akarakoc/mystream/wiki/User-Scenarios)
-   - [Mock-up Design](https://github.com/akarakoc/mystream/wiki/Mockup-Design)
-   - [Glossary](https://github.com/akarakoc/mystream/wiki/Glossary)
