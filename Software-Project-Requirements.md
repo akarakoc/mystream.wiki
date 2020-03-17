@@ -13,7 +13,7 @@
 |    **FR-6**    |    **Community-3**    |    Community owners shall be able to modify the community that they created.    |    
 |    **FR-7**    |    **Community-4**    |    Community owners shall be able to delete the community that they created.    |    
 |    **FR-8**    |    **PostType-1**    |    Authorized users or community owners shall be able to create posttypes via information of Post Type Name, Explanation, Semantic Tags and other fields with types String, Number, Enumeration, Image, Geolocation and Audio.    |    
-|    **FR-9**    |    **PostType-2**    |    Authorized users or community owners shall be able to create community specific enumerated types for communities to provide limited value list for fields in post types.     |    
+|    **FR-9**    |    **PostType-2**    |    Authorized users or community owners shall be able to create community specific enumerated fields for communities to provide limited value list for fields in post types.     |    
 |    **FR-10**    |    **PostType-3**    |    Authorized users or community owners shall be able to add fields with types String, Number, Enumeration, Image, Geolocation and Audio to post types that they created.      | 
 |    **FR-11**    |    **PostType-4**    |    Community owners shall be able to modify the posttypes in their communities.    |   
 |    **FR-12**    |    **PostType-5**    |    Authorized users shall be able to modify the posttypes that they created.    |    
