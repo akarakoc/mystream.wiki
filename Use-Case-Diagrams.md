@@ -2,10 +2,12 @@
 ### FR-1 (Browse)
 ***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/1%20-%20%20FR-1%20(Ali).png">
+
 ***
 ### FR-2, FR-3 (Register,Login)
 ***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/2%20-%20FR-2%2CFR-3%20(Ali).png">
+
 ***
 ### FR-4,FR-5,FR-6,FR-7 (Create Community, Join Community, Modify Community, Delete Community)
 ***
