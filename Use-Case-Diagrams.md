@@ -1,7 +1,14 @@
+***
+### FR-1 (Browse)
+***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/1%20-%20%20FR-1%20(Ali).png">
-
+***
+### FR-2, FR-3 (Register,Login)
+***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/2%20-%20FR-2%2CFR-3%20(Ali).png">
-
+***
+### FR-4,FR-5,FR-6,FR-7 (Create Community, Join Community, Modify Community, Delete Community)
+***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/3%20-%20FR-4%2CFR-5%2CFR-6%2C%20FR-7%20(Tutku).png">
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/4%20-%20FR-8%2CFR-9%2CFR-10%2CFR-11%2CFR-12%2CFR-13%2CFR-14%20(Tutku).png">
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/5%20-%20FR-16%2C%20FR-17%2C%20FR-18%2C%20FR-19(Melike).png">
