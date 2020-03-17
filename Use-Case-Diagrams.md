@@ -12,10 +12,10 @@
 ### FR-4,FR-5,FR-6,FR-7 (Community 1-2-3-4)
 ***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/3%20-%20FR-4%2CFR-5%2CFR-6%2C%20FR-7%20(Tutku).png">
+
 ***
 ### FR-8,FR-9,FR-10,FR-11,FR-12,FR-13,FR-14 (Posttype 1-2-3-4-5-6-7-8)
 ***
-
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/usecase/4%20-%20FR-8%2CFR-9%2CFR-10%2CFR-11%2CFR-12%2CFR-13%2CFR-14%20(Tutku).png">
 
 ***
