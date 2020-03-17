@@ -18,7 +18,7 @@ The topics of meeting which will be held on 11 March 2020 are:
 ***
 
 **Discussion:**
-1. Requirements between 1-15 are assigned to Tutku Sevgi Bayrı, 16-29 are assigned to Melike Ateş Karayol, 30-37 are assigned to Ali Karakoç. 
+1. Requirements between 1-15 are assigned to Sevgi Tutku Bayrı, 16-29 are assigned to Melike Ateş Karayol, 30-37 are assigned to Ali Karakoç. 
 2. It is stated that in use case diagrams would not contains so many details, more detailed diagram would be prepared as Sequence diagram. 
 3. As a design tool, lucidchart will be used.
 4. Software design diagrams from SWE-573 would be shared between members and they will be checked our before starting new ones.
