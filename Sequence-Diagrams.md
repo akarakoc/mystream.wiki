@@ -39,7 +39,7 @@
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/sequence/8%20-%20FR-16%2C%20FR-19%2C%20FR-20%20(%20Melike%20).png">
 
 ***
-### FR-17, FR-21, FR-22 (Post2,6,7)
+### FR-17, FR-21, FR-22 (Post 2,6,7)
 ***
 <img src="https://github.com/akarakoc/mystream/blob/master/items/UML/sequence/9%20-%20FR-17%2C%20FR-21%2C%20FR-22%20(Melike).png">
 
