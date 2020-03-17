@@ -21,7 +21,7 @@
 ***
 ### FR-06, FR-07 (Community 3,4)
 ***
-https://github.com/akarakoc/mystream/blob/master/items/UML/sequence/5%20-%20FR-06%2CFR-07%20(Tutku).png
+<img src="https://github.com/akarakoc/mystream/blob/master/items/UML/sequence/5%20-%20FR-06%2CFR-07%20(Tutku).png">
 
 ***
 ### FR-08, FR-09, FR-10 (Posttype 1,2,3)
