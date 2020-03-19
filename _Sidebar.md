@@ -12,6 +12,10 @@
    - [User Scenarios](https://github.com/akarakoc/mystream/wiki/User-Scenarios)
    - [Mock-up Design](https://github.com/akarakoc/mystream/wiki/Mockup-Design)
    - [Glossary](https://github.com/akarakoc/mystream/wiki/Glossary)
+   - [**_Design Diagrams_**](https://github.com/akarakoc/mystream/wiki/UML-Diagrams)
+      - [Use Case Diagrams](https://github.com/akarakoc/mystream/wiki/Use-Case-Diagrams)
+      - [Sequence Diagrams](https://github.com/akarakoc/mystream/wiki/Sequence-Diagrams)
+      - [Class Diagrams](https://github.com/akarakoc/mystream/wiki/Class-Diagrams)
 
 ***
 
