@@ -27,3 +27,4 @@
    - [03/11/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-5-Agenda-and-Report-03-11-2020)
    - [03/16/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-6-Agenda-and-Report-03-16-2020)
    - [03/23/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-7-Agenda-and-Report-03-23-2020)
+   - [04/04/2020]   |  [ Agenda and Report](https://github.com/akarakoc/mystream/wiki/Meeting-8-Agenda-and-Report-04-04-2020)
