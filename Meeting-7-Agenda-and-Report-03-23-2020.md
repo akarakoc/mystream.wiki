@@ -29,7 +29,7 @@ The topics of meeting which will be held on 23 March 2020 are:
 |--|----------------------|--------------------|---------------------------|----------|
 | 1 |  Sevgi Tutku Bayrı  | Research about activity stream and its django and python implementations| 4 man/hour                | 4-APR-2020 - Monday |
 | 2 |  Melike Ateş Karayol|  Research about annotations, its usage and implementations.  | 4 man/hour                | 4-APR-2020 - Monday |
-| 3 |  Ali Karakoç        |  Reviewing last semester's code  | 3 man/hour                | 4-APR-2020 - Monday |
+| 3 |  Ali Karakoç        |  Reviewing last semester's code  | 4 man/hour                | 4-APR-2020 - Monday |
 
 
 ***
