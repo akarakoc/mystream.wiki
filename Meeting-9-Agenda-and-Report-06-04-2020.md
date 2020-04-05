@@ -4,7 +4,7 @@
 **Duration:** ~ 1 Hour @Hangouts @08:00 pm
 ***
 **Participants:** 
-- [Suzan Üsküdarlı]
+-  Suzan Üsküdarlı
 - [Ali Karakoç](https://github.com/akarakoc)<br>
 - [Melike Ateş Karayol](https://github.com/mateskarayol)<br>
 - [Sevgi Tutku Bayrı](https://github.com/tutkubayri)
