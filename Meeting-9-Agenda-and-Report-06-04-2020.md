@@ -1,7 +1,7 @@
 ***
 **Date:** 06 Month 2020
 ***
-**Duration:** ~ 1 Hour @Hangouts
+**Duration:** ~ 1 Hour @Hangouts @08:00 pm
 ***
 **Participants:** 
 - [Suzan Üsküdarlı]
@@ -13,7 +13,7 @@
 ***
 **Agenda:**
 
-The topics of meeting which will be held on DD Month 2020 are:
+The topics of meeting which will be held on 06 April 2020 are:
 1. Software development diagrams ( Class diagram, Use case diagram, Sequence diagram)
 2. Annotation server and json-ld structure
 3. Activity Stream
