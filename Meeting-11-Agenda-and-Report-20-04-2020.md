@@ -15,7 +15,7 @@
 
 The topics of meeting which will be held on 13 April 2020 are:
 1. Activity stream operations
-2. Verify enhancements related to Annotation.
+2. Web Annotation js libraries
 
 ***
 
