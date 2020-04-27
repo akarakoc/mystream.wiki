@@ -22,7 +22,7 @@ The topics of meeting which will be held on 20 April 2020 are:
 **Discussion:**
 1. Activity stream should be gather in one place.
 2. Subscription-publication design model should be implemented for activity stream.
-3. ApacheEncubator, Annotator JS should be researched for annotations.
+3. Apache Incubator, Annotator JS should be researched for annotations.
 ***
 
 **Activity items:**
