@@ -34,7 +34,8 @@ The topics of meeting which will be held on 11 May 2020 are:
 |--|----------------------|---------------------------|---------------------------|----------------------|
 | 1 | Sevgi Tutku Bayrı |  Revising the Gantt Chart | 2 man/hour               | 18-MAY-2020 - MONDAY |
 | 2 | Sevgi Tutku Bayrı |  Implementing Activity Stream | 4 man/hour               | 18-MAY-2020 - MONDAY |
-| 3 | Melike Ateş Karayol |  Implementing Text Annotation | 4 man/hour               | 18-MAY-2020 - MONDAY |
+| 3 | Melike Ateş Karayol |  Implementing Image Annotation | 4 man/hour               | 18-MAY-2020 - MONDAY |
+| 4 | Melike Ateş Karayol |  Figuring out if URI is written in annotation | 2 man/hour               | 18-MAY-2020 - MONDAY |
 
 
 ***
