@@ -21,11 +21,11 @@ The topics of meeting which will be held on 11 May 2020 are:
 ***
 
 **Discussion:**
-1. The improvements that can be done in the gantt chart which are dividing the task into smaller tasks, time arrangement of the tasks that are dedicated to the same person are discussed. 
-2. Also the task "Creating Forms" will be divided according to the pages of the forms.
-3. Regex can be used to decide whether the text includes URI or not.
-4. Annotations can be listed on the right side of the page like a panel. It can also be dynamic.
-5. Next week's milestones are completing the majority of activity stream and completing image annotation.
+* The improvements that can be done in the gantt chart which are dividing the task into smaller tasks, time arrangement of the tasks that are dedicated to the same person are discussed. 
+* Also the task "Creating Forms" will be divided according to the pages of the forms.
+* Regex can be used to decide whether the text includes URI or not.
+* Annotations can be listed on the right side of the page like a panel. It can also be dynamic.
+* Next week's milestones are completing the majority of activity stream and completing image annotation.
 
 ***
 
