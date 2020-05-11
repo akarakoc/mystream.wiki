@@ -1,7 +1,7 @@
 ***
 **Date:** 27 April 2020
 ***
-**Duration:** ~ 0.5 Hour @Hangouts @18:30 pm
+**Duration:** ~ 0.5 Hour @Hangouts @19:00 pm
 ***
 **Participants:** 
 -  Suzan Üsküdarlı
