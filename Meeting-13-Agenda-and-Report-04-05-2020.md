@@ -24,7 +24,7 @@ The topics of meeting which will be held on 11 May 2020 are:
 * Pop up will be created for the annotation creation.
 * Image annotation will be completed.
 * Seperate pages for posts will be created.
-* Next week's milestones are completing image annotation, gantt chart in Project Libre.
+* Next week's milestones are completing video annotation, gantt chart in Project Libre.
 
 ***
 
@@ -32,7 +32,7 @@ The topics of meeting which will be held on 11 May 2020 are:
 | Id | Responsible Member/s | Task Description        | Planned Effort (man/hour) | Deadline             | 
 |--|----------------------|---------------------------|---------------------------|----------------------|
 | 1 | Ali Karakoç |  Moving the Gantt Chart to Project Libre | 1 man/hour               | 11-MAY-2020 - MONDAY |
-| 2 | Melike Ateş Karayol |  Implementing Image Annotation | 4 man/hour               | 11-MAY-2020 - MONDAY |
-| 3 | Ali Karakoç |  Implementing Image Annotation work to the project | 3 man/hour               | 11-MAY-2020 - MONDAY |
+| 2 | Melike Ateş Karayol |  Implementing Video Annotation | 4 man/hour               | 11-MAY-2020 - MONDAY |
+| 3 | Ali Karakoç |  Implementing Video Annotation work to the project | 3 man/hour               | 11-MAY-2020 - MONDAY |
 | 4 | Sevgi Tutku Bayrı |  Creating this week's meeting note | 0,5 man/hour               | 11-MAY-2020 - MONDAY |
 ***
