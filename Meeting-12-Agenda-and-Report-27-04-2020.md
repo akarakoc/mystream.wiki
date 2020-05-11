@@ -20,7 +20,8 @@ The topics of meeting which will be held on 27 April 2020 are:
 ***
 
 **Discussion:**
-
+* It is decided using right click to start to create annotation.
+* A pop up will be opened when it is right clicked.
 ***
 
 **Activity items:**
