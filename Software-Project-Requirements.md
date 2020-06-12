@@ -38,10 +38,12 @@
 |    **FR-31**    |    **Search-2**    |    Authorized users or community owners shall be able to make search for communities via keyword that will be searched in fields namely Community Name, Explanation and Semantic Tags.     |    
 |    **FR-32**    |    **Search-3**    |    Authorized users or community owners shall be able to make search for posts via keyword that will be searched in fields namely Post Name, Explanation and Semantic Tags.     |    
 |    **FR-33**    |    **Annotation-1**    |    **Authorized users or community owners shall be able to create audio versions of posts. **   |    
-|    **FR-34**    |    **Annotation-2**    |   ** Authorized users or community owners shall be able to add related information for tips, hints, people and organizations to posts.**    |    
-|    **FR-35**    |    **Stream-1**    |    Authorized users or community owners shall be able to subscribe to post types and get notifications when new post is created for subscribed types.    |    
-|    **FR-36**    |    **Stream-2**    |    Authorized users or community owners shall be able to subscribe to posts and get notifications when the post is updated, deleted, commented, liked or flagged.     |    
-|    **FR-37**    |    **Report-1**    |    Community owners shall be able to see generate reports containing post information in community.     |    
+|    **FR-34**    |    **Annotation-2**    |   **Authorized users or community owners shall be able to add related information for tips, hints, people and organizations to posts.**    |    
+|    **FR-35**    |    **Annotation-3**    |   **Authorized users or community owners shall be able to list all annotations on the sidebar on Post Details Page.**|
+|    **FR-36**    |    **Annotation-4**    |   **Authorized users or community owners shall be able to search between all annotations via keyword on the sidebar on Post Details Page.** |
+|    **FR-37**    |    **Stream-1**    |    Authorized users or community owners shall be able to subscribe to post types and get notifications when new post is created for subscribed types.    |    
+|    **FR-38**    |    **Stream-2**    |    Authorized users or community owners shall be able to subscribe to posts and get notifications when the post is updated, deleted, commented, liked or flagged.     |    
+|    **FR-39**    |    **Report-1**    |    Community owners shall be able to see generate reports containing post information in community.     |    
 
 
 ###   NON-FUNCTIONAL REQUIREMENTS
