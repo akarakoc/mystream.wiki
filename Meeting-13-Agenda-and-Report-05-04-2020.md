@@ -13,7 +13,7 @@
 ***
 **Agenda:**
 
-The topics of meeting which will be held on 11 May 2020 are:
+The topics of meeting which will be held on 4 May 2020 are:
 1. Showing the Gantt Chart that is created in LucidChart.
 2. Showing progress in Annotation.  
 
