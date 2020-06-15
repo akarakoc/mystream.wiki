@@ -27,7 +27,9 @@ The topics of meeting which will be held on 27 April 2020 are:
 **Activity items:**
 | Id | Responsible Member/s | Task Description        | Planned Effort (man/hour) | Deadline             | 
 |--|----------------------|---------------------------|---------------------------|----------------------|
-| 1 | ... |  ... | ... man/hour               | DD-MMM-2020 - Day of week |
-
+| 1 | Ali Karakoç |  Create Gantt Chart in LucidChart | 2.5 man/hour               | 04-MAY-2020 - MONDAY |
+| 2 | Sevgi Tutku Bayrı |  Create Gantt Chart in LucidChart | 1.5 man/hour               | 04-MAY-2020 - MONDAY |
+| 3 | Melike Ateş Karayol |  Implement annotation  | 4 man/hour               | 04-MAY-2020 - MONDAY |
+| 4 | Melike Ateş Karayol |  Implement fronend side of annotation usage | 2.5 man/hour               | 04-MAY-2020 - MONDAY |
 
 ***
