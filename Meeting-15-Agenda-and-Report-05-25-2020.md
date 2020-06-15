@@ -22,6 +22,7 @@ The topics of meeting which will be held on 25 May 2020 are:
 **Discussion:**
 * Scrolling through the annotations can be implemented.
 * A control that considers turkish characters in the search should be implemented.
+* Fixing Gantt Chart should be done.
 
 ***
 
@@ -34,6 +35,9 @@ The topics of meeting which will be held on 25 May 2020 are:
 | 4 | Melike Ateş Karayol |  Adding scrolling to the annotation sidebar | 2.5 man/hour               | 1-JUNE-2020 - MONDAY |
 | 5 | Melike Ateş Karayol |  Adding Image Annotation implementation to the project | 6 man/hour               | 1-JUNE-2020 - MONDAY |
 | 6 | Sevgi Tutku Bayrı |  Adding Image Annotation implementation to the project | 2.5 man/hour               | 1-JUNE-2020 - MONDAY |
+| 7 | Melike Ateş Karayol |  Fixing Gantt Chart | 1.5 man/hour               | 1-JUNE-2020 - MONDAY |
+| 8 | Ali Karakoç |  Fixing Gantt Chart | 1.5 man/hour               | 1-JUNE-2020 - MONDAY |
+| 9 | Sevgi Tutku Bayrı |  Fixing Gantt Chart | 1.5 man/hour               | 1-JUNE-2020 - MONDAY |
 
 
 ***
